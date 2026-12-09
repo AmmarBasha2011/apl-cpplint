@@ -1,20 +1,20 @@
 {
-  "name": "cpplint",
-  "package": "cpplint",
-  "version": "1.0.0",
-  "title": "مكتبة cpplint — مكتبة cpplint للغة APL للغة APL",
-  "description": "مكتبة cpplint للغة APL. كلمات عربية للغة APL تلف حزمة cpplint.",
-  "entry": "cpplint_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cpplint"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cpplint"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cpplint"
+ "name": "cpplint",
+ "package": "cpplint",
+ "version": "1.0.0",
+ "title": "مكتبة cpplint للغة APL",
+ "description": "مكتبة cpplint للغة APL. كلمات عربية للغة APL تلف حزمة cpplint.",
+ "entry": "cpplint_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cpplint"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cpplint"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cpplint"
 }
