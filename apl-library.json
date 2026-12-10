@@ -3,7 +3,7 @@
  "package": "cpplint",
  "version": "1.0.0",
  "title": "مكتبة cpplint للغة APL",
- "description": "مكتبة cpplint للغة APL. كلمات عربية للغة APL تلف حزمة cpplint.",
+ "description": "فحص ملفات C++ وفق دليل أسلوب Google بأسماء عربية: إزالة التعليقات متعددة الأسطر وفحص التعبيرات.",
  "entry": "cpplint_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
